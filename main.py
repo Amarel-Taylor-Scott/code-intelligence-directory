@@ -1,4 +1,4 @@
-"""Code Intelligence & Code-Graph Tools Directory — CLI.
+"""Code Intelligence & Code-Graph Tools Directory: CLI.
 
 Search, filter, and export a curated registry of deterministic code-intelligence
 tools, and regenerate the README from it.

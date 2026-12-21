@@ -1,11 +1,11 @@
-"""Code Intelligence & Code-Graph Tools Directory — curated registry.
+"""Code Intelligence & Code-Graph Tools Directory: curated registry.
 
-A catalog of **deterministic code-intelligence tools** — parser/syntax engines,
+A catalog of **deterministic code-intelligence tools**: parser/syntax engines,
 structural search & rewrite, code indexers & graphs, the protocols that power
 editor code navigation, and code-search platforms.
 
 These are AST/parser-based ("deterministic") tools that map, index, and navigate
-source code — distinct from AI coding *assistants* and from repo→prompt context
+source code: distinct from AI coding *assistants* and from repo→prompt context
 tools. Each entry records: name, org, category, whether it is open source, its
 license (or "Proprietary"), a short note, and a canonical link (GitHub repo for
 OSS, spec/homepage otherwise). Open protocols are listed with status "Open spec".
@@ -47,7 +47,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public deterministic code-intelligence tools (links only).
+# Registry: curated, public deterministic code-intelligence tools (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -90,6 +90,18 @@ TOOLS: list[Tool] = [
          "https://github.com/github/stack-graphs", True, "MIT",
          note="Name-resolution graphs for precise code navigation.",
          tags=("name-resolution", "graph")),
+    Tool("TaedriCodeGraph", "Teleion Labs", Category.code_indexer,
+         "https://github.com/Amarel-Taylor-Scott/TaedriCodeGraph", False, "Proprietary",
+         note="AST-only evidence-backed code-knowledge and primitive-capsule graph database with SQLite FTS5/LSH projections (public preview, all rights reserved).",
+         tags=("code-graph", "ast", "fts5", "sqlite", "capsules")),
+    Tool("codemap", "Amarel-Taylor-Scott", Category.code_indexer,
+         "https://github.com/Amarel-Taylor-Scott/codemap", True, "MIT",
+         note="Hybrid cross-repo code-intelligence index combining tree-sitter structural graphs, BM25, embeddings, and call-graph/dataflow tracing via CLI and MCP.",
+         tags=("tree-sitter", "bm25", "call-graph", "mcp", "cross-repo")),
+    Tool("hybrid-graph-mapper", "Amarel-Taylor-Scott", Category.code_indexer,
+         "https://github.com/Amarel-Taylor-Scott/hybrid-graph-mapper", True, "MIT",
+         note="Provenance-aware code and document knowledge-graph builder fusing deterministic AST/NLP parsing with both-context edge scoring.",
+         tags=("knowledge-graph", "ast", "provenance", "code-graph")),
 
     # --- Protocols & specs ---
     Tool("Language Server Protocol (LSP)", "Microsoft", Category.protocol,

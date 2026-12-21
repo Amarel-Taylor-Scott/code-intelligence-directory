@@ -1,12 +1,12 @@
 # Contributing
 
 This is a curated directory of public **deterministic code-intelligence tools**.
-Listings are pointers to upstream repos/specs (name, org, category, license) — no
+Listings are pointers to upstream repos/specs (name, org, category, license): no
 third-party code is vendored.
 
 ## Add or update an entry
 
-1. Edit [`data.py`](data.py) — add a `Tool(...)` with the correct category, the
+1. Edit [`data.py`](data.py): add a `Tool(...)` with the correct category, the
    `open_source` flag, the EXACT license (or `"Proprietary"` / `"Open spec"` for a
    protocol), a short note, and the canonical link. Omit anything you can't verify.
 2. Run `python main.py generate` to refresh `README.md`.
@@ -15,7 +15,7 @@ third-party code is vendored.
 
 ## Quality bar
 
-- Keep the focus on **deterministic** (AST/parser-based) code intelligence —
+- Keep the focus on **deterministic** (AST/parser-based) code intelligence -
   parsers, structural search, indexers, protocols, code-search platforms. This is
   *not* a list of AI coding assistants.
 - Record the EXACT license; mark protocols/specs `"Open spec"` and hosted-only
