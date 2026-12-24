@@ -1,0 +1,23 @@
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:Amarel-Taylor-Scott/TaedriCodeGraph", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:Amarel-Taylor-Scott/codemap", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:Amarel-Taylor-Scott/hybrid-graph-mapper", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:ast-grep/ast-grep", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:comby-tools/comby", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:getgrit/gritql", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:github/stack-graphs", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:kythe/kythe", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:semgrep/semgrep", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:sourcegraph/scip", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:sourcegraph/zoekt", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:tree-sitter/tree-sitter", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory", "to": "github:universal-ctags/ctags", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/data.py", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/main.py", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/report.py", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/code-intelligence-directory/tests", "to": "github:Amarel-Taylor-Scott/code-intelligence-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
